@@ -16,3 +16,7 @@ Abra `index.html` no navegador ou sirva a pasta com qualquer servidor HTTP está
 ## Limitações da demonstração
 
 Os dados são fictícios e salvos no armazenamento local do navegador. Não há autenticação, banco compartilhado, usuários reais, leilão concorrente, negociações reais, integração com jogos ou API de jogadores. A classificação mistura resultados simulados com equipes fictícias. Lances e propostas são ilustrativos e não realizam transferências. Para produção são necessários backend, banco de dados, autenticação e regras validadas de cada liga.
+
+## Catálogo e transferências
+
+A vitrine de teste permite procurar por nome, edição ou categoria e filtrar por tipo de oferta e posição. O adaptador em `catalogo.js` aceita metadados individuais por carta, inclusive ID externo, categoria, edição, overall base e máximo, ímpetos e URL HTTPS de imagem. Os dados exibidos continuam sendo os exemplos locais; o adaptador não consulta o Supabase e não importa imagens. A integração futura requer uma fonte autorizada, acesso seguro ao banco e lógica de ofertas reais.
