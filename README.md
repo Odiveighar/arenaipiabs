@@ -20,3 +20,5 @@ Os dados são fictícios e salvos no armazenamento local do navegador. Há leitu
 ## Catálogo e transferências
 
 A vitrine de teste permite procurar por nome, edição ou categoria e filtrar por tipo de oferta e posição. O adaptador em `catalogo.js` aceita metadados individuais por carta, inclusive ID externo, categoria, edição, overall base e máximo, ímpetos e URL HTTPS de imagem. A vitrine combina exemplos locais com ofertas de teste lidas do Supabase; não importa imagens. Compras, elenco, saldo e lances continuam locais ao navegador. Uma integração completa requer fonte autorizada, autenticação e transações seguras para ofertas reais.
+
+Os leilões exibem prazo de 24 horas iniciado e salvo no navegador de cada visitante; ao expirar, os lances locais são bloqueados. Ainda não há prazo compartilhado, vencedor automático ou liquidação. A formação aplica uma redução simulada de 10% fora da posição cadastrada e mostra a nota reduzida na carta; não corresponde à fórmula oficial do eFootball.
