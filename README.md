@@ -34,3 +34,5 @@ O ranking usa apenas campeonatos simulados concluídos no navegador; o desempate
 A presença online é aproximada: contas conectadas atualizam sua presença a cada 30 segundos e desaparecem após cerca de 90 segundos sem atualização. Os perfis aceitam fotos JPG, PNG e WebP de até 20 MiB; imagens de perfil são públicas.
 
 Na foto de perfil, uma prévia circular permite ajustar zoom e posição; a imagem recortada é enviada em PNG após salvar.
+
+As fotografias de referência de jogadores no mercado e no elenco vêm do Wikimedia Commons. Os autores, licenças e arquivos de origem estão identificados em cada carta ou na seção de créditos do elenco; não são as artes oficiais do eFootball.
