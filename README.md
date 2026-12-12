@@ -26,3 +26,7 @@ Os leilões exibem prazo de 24 horas iniciado e salvo no navegador de cada visit
 ## Comunidade em teste
 
 Contas por e-mail exigem confirmação. O Supabase deste projeto usa SMTP padrão, que restringe os destinatários aos membros da organização; será necessário configurar SMTP próprio para inscrições abertas. Campeonatos e inscrições são compartilhados, mas calendário, partidas, premiações, W.O., salários e restrições de cartas ainda não são automatizados. A atribuição do cargo DEV é feita no servidor após confirmação de e-mail, e não pode ser escolhida no cadastro.
+
+## Ranking e conquistas de teste
+
+O ranking usa apenas campeonatos simulados concluídos no navegador; o desempate é por títulos, vices e terceiros lugares. As conquistas calculam pódios, vitórias, gols, jogos sem sofrer gols e hat-trick. Sequências invictas usam apenas partidas que possuem data de registro, adicionada nesta versão; resultados antigos sem data não são usados para sequência. Um amistoso de teste pode ser criado na página Partidas. Estes dados não são compartilhados entre contas e ainda não há resultados validados dos campeonatos da comunidade.
