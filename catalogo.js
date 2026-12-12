@@ -3,7 +3,7 @@
 const filtrosCatalogo={busca:'',tipo:'todos',posicao:'todas'};
 // Prazo local de demonstração; ainda não há encerramento compartilhado.
 data.prazosDemo ||= {};
-function prazoDemo(id){if(!data.prazosDemo[id]){data.prazosDemo[id]=Date.now()+86400000;save()}return data.prazosDemo[id]}
+function prazoDemo(id){data.prazosDemo ||= {};if(!data.prazosDemo[id]){data.prazosDemo[id]=Date.now()+86400000;save()}return data.prazosDemo[id]}
 function textoPrazo(t){const n=Math.max(0,Math.ceil((t-Date.now())/1000));if(!n)return 'Encerrado';return 'Termina em '+String(Math.floor(n/3600)).padStart(2,'0')+':'+String(Math.floor(n%3600/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}
 
 const supabaseCatalogo={url:'https://iprcircpuflzanfjoggb.supabase.co',chave:'sb_publishable_Kum-iKLhbqPjeskHHfNepA_SI7JJ4UC',ofertas:[],estado:'carregando'};
