@@ -32,3 +32,5 @@ Contas por e-mail exigem confirmação. O Supabase deste projeto usa SMTP padrã
 O ranking usa apenas campeonatos simulados concluídos no navegador; o desempate é por títulos, vices e terceiros lugares. As conquistas calculam pódios, vitórias, gols, jogos sem sofrer gols e hat-trick. Sequências invictas usam apenas partidas que possuem data de registro, adicionada nesta versão; resultados antigos sem data não são usados para sequência. Um amistoso de teste pode ser criado na página Partidas. Estes dados não são compartilhados entre contas e ainda não há resultados validados dos campeonatos da comunidade.
 
 A presença online é aproximada: contas conectadas atualizam sua presença a cada 30 segundos e desaparecem após cerca de 90 segundos sem atualização. Os perfis aceitam fotos JPG, PNG e WebP de até 20 MiB; imagens de perfil são públicas.
+
+Na foto de perfil, uma prévia circular permite ajustar zoom e posição; a imagem recortada é enviada em PNG após salvar.
